@@ -180,7 +180,7 @@ python main.py
 # (선택) 프로젝트 구조
 
 ```
-PREGNANCYSUCC.../
+PROJECT.../
 ├── data/                   # 원본 데이터 파일
 │   ├── test.csv            # 테스트 데이터
 │   └── train.csv           # 학습 데이터
